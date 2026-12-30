@@ -1,5 +1,5 @@
 {
-  "_dataFreshness": "Thursday, 3 December 2026 07:30:00 UTC",
+  "_dataFreshness": "Wednesday, 30 December 2026 17:00:01 UTC",
   "store": {
     "sm": {
       "email": "",
@@ -23,7 +23,7 @@
     "mainLang": "en",
     "phoneNumber": "+9613574745",
     "displayedPhoneNumber": "03 574 745",
-    "storeLogo": "https://menus.blob.core.windows.net/shared/6a17240f2d67f9047e7ccda4/c3288ea2-8468-4ce0-a57c-8a9b845282b6.png",
+    "storeLogo": "https://menus.blob.core.windows.net/shared/6a17240f2d67f9047e7ccda4/fe46bafe-37f7-4dc7-8bd0-8c34ae1dfbb2.jpeg",
     "storeName": "Moonlight",
     "quote": null,
     "aboutUs": "",
@@ -1069,13 +1069,13 @@
       "sizes": []
     },
     {
-      "_id": "6a64a209f7db5a999a3b8472",
+      "_id": "6a64a209f7db5a999a3b846c",
       "menuId": "6a17240f2d67f9047e7ccda4",
       "subcategoryId": "6a64a209f7db5a999a3b8429",
-      "label": "Tawouk Platter",
-      "description": "Grilled tawouk served with saison salad, grilled fries and lemon mustard dip.",
+      "label": "Tuna Sandwich",
+      "description": null,
       "unit": null,
-      "order": 3,
+      "order": 2,
       "price": null,
       "img": "",
       "bgImg": null,
@@ -1086,13 +1086,13 @@
       "is_New": true
     },
     {
-      "_id": "6a64a209f7db5a999a3b846c",
+      "_id": "6a64a209f7db5a999a3b8472",
       "menuId": "6a17240f2d67f9047e7ccda4",
       "subcategoryId": "6a64a209f7db5a999a3b8429",
-      "label": "Tuna Sandwich",
-      "description": null,
+      "label": "Tawouk Platter",
+      "description": "Grilled tawouk served with saison salad, grilled fries and lemon mustard dip.",
       "unit": null,
-      "order": 2,
+      "order": 3,
       "price": null,
       "img": "",
       "bgImg": null,
